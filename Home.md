@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework4
-Commit: ea08dc26878e38728572b90eb61ceda9a903b053
+Commit: 6daf5f421d14cc242185c9d83a4cddc9101e1260
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -47,9 +47,8 @@ echo "  hello world   " | ./build/examples/trim_strings
 @@ -1,3 +1,3 @@
 
  Example program that trims strings.
--Please enter a string: 
--Your trim string:'hello world'
-+Please enter a string:
+ Please enter a string:
+-Your trimmed string:'hello world'
 +Your trimmed string: 'hello world'
 
 ```
@@ -57,8 +56,8 @@ echo "  hello world   " | ./build/examples/trim_strings
 **`stdout`**
 ```
 Example program that trims strings.
-Please enter a string: 
-Your trim string:'hello world'
+Please enter a string:
+Your trimmed string:'hello world'
 
 ```
 
