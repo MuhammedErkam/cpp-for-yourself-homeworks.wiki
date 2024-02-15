@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework4
-Commit: 1455f0b3ef22de461d8421b0c22631cd84f5fbe9
+Commit: ec1c1e5055df470a98f97495e776ff862051ba63
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -17,69 +17,48 @@ Commit: 1455f0b3ef22de461d8421b0c22631cd84f5fbe9
 |  |  | Guess 1 out of 1 numbers | ✅ |
 |  |  | Guess after some searching | ✅ |
 | Homework 4 | Strings processing library | Configure CMake | ✅ |
-|  |  | Build code | ❌ |
+|  |  | Build code | ✅ |
+|  |  | Run your tests | ✅ |
+|  |  | Inject and build validation tests | ✅ |
+|  |  | Run your and validation tests | ✅ |
 |  | Strings processing binaries | Configure CMake | ✅ |
-|  |  | Build code | ❌ |
+|  |  | Build code | ✅ |
+|  |  | Split string | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 4 | Strings processing library | Build code</b></summary>
+<details><summary><b>Homework 4 | Strings processing binaries | Split string</b></summary>
 
 
-**`Status code`** 2
+**`Status code`** 13
 
-**`stderr`**
-```css
-c++: fatal error: cannot specify ‘-o’ with ‘-c’, ‘-S’ or ‘-E’ with multiple files
-compilation terminated.
-c++: fatal error: cannot specify ‘-o’ with ‘-c’, ‘-S’ or ‘-E’ with multiple files
-compilation terminated.
-gmake[2]: *** [no_strings_attached/CMakeFiles/string_split.dir/build.make:76: no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o] Error 1
-gmake[2]: *** [no_strings_attached/CMakeFiles/string_trim.dir/build.make:76: no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:949: no_strings_attached/CMakeFiles/string_split.dir/all] Error 2
-gmake[1]: *** Waiting for unfinished jobs....
-gmake[1]: *** [CMakeFiles/Makefile2:975: no_strings_attached/CMakeFiles/string_trim.dir/all] Error 2
-gmake: *** [Makefile:146: all] Error 2
+**`Input`**
+```
+echo "hello world" | ./build/examples/split_strings
+```
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1,4 +1,3 @@
+
+ Example program that splits strings.
+-Please enter a string: 
++Please enter a string:
+ Your split string: 'hello' 'world'
+-'hello' 'world'
 
 ```
 
 **`stdout`**
 ```
-[  5%] Building CXX object no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o
-[ 10%] Building CXX object no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o
-
-```
-
-
---------
-
-</details>
-
-
-<details><summary><b>Homework 4 | Strings processing binaries | Build code</b></summary>
-
-
-**`Status code`** 2
-
-**`stderr`**
-```css
-c++: fatal error: cannot specify ‘-o’ with ‘-c’, ‘-S’ or ‘-E’ with multiple files
-compilation terminated.
-c++: fatal error: cannot specify ‘-o’ with ‘-c’, ‘-S’ or ‘-E’ with multiple files
-compilation terminated.
-gmake[2]: *** [no_strings_attached/CMakeFiles/string_split.dir/build.make:76: no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:949: no_strings_attached/CMakeFiles/string_split.dir/all] Error 2
-gmake[1]: *** Waiting for unfinished jobs....
-gmake[2]: *** [no_strings_attached/CMakeFiles/string_trim.dir/build.make:76: no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:975: no_strings_attached/CMakeFiles/string_trim.dir/all] Error 2
-gmake: *** [Makefile:146: all] Error 2
-
-```
-
-**`stdout`**
-```
-[  5%] Building CXX object no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o
-[ 10%] Building CXX object no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o
+Example program that splits strings.
+Please enter a string: 
+Your split string: 'hello' 'world'
+'hello' 'world'
 
 ```
 
