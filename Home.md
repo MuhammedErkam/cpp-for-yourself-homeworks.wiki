@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework4
-Commit: ec1c1e5055df470a98f97495e776ff862051ba63
+Commit: 161f4f528c9b43af06398184a9aed0a7f5ffb1b9
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -43,13 +43,12 @@ echo "hello world" | ./build/examples/split_strings
 
 +++ Expected output
 
-@@ -1,4 +1,3 @@
+@@ -1,3 +1,3 @@
 
  Example program that splits strings.
 -Please enter a string: 
 +Please enter a string:
  Your split string: 'hello' 'world'
--'hello' 'world'
 
 ```
 
@@ -58,7 +57,6 @@ echo "hello world" | ./build/examples/split_strings
 Example program that splits strings.
 Please enter a string: 
 Your split string: 'hello' 'world'
-'hello' 'world'
 
 ```
 
