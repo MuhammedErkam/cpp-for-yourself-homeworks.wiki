@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework4
-Commit: c406a705cab683b92743435f083d03b2b71083fd
+Commit: 1455f0b3ef22de461d8421b0c22631cd84f5fbe9
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -16,29 +16,37 @@ Commit: c406a705cab683b92743435f083d03b2b71083fd
 | Homework 3 | Guessing game | Build binary | ✅ |
 |  |  | Guess 1 out of 1 numbers | ✅ |
 |  |  | Guess after some searching | ✅ |
-| Homework 4 | Strings processing library | Configure CMake | ❌ |
-|  | Strings processing binaries | Configure CMake | ❌ |
+| Homework 4 | Strings processing library | Configure CMake | ✅ |
+|  |  | Build code | ❌ |
+|  | Strings processing binaries | Configure CMake | ✅ |
+|  |  | Build code | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 4 | Strings processing library | Configure CMake</b></summary>
+<details><summary><b>Homework 4 | Strings processing library | Build code</b></summary>
 
 
-**`Status code`** 1
+**`Status code`** 2
 
 **`stderr`**
 ```css
-CMake Error at CMakeLists.txt:19:
-  Parse error.  Expected a newline, got identifier with text
-  "add_subdirectory".
-
-
+c++: fatal error: cannot specify ‘-o’ with ‘-c’, ‘-S’ or ‘-E’ with multiple files
+compilation terminated.
+c++: fatal error: cannot specify ‘-o’ with ‘-c’, ‘-S’ or ‘-E’ with multiple files
+compilation terminated.
+gmake[2]: *** [no_strings_attached/CMakeFiles/string_split.dir/build.make:76: no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o] Error 1
+gmake[2]: *** [no_strings_attached/CMakeFiles/string_trim.dir/build.make:76: no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:949: no_strings_attached/CMakeFiles/string_split.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:975: no_strings_attached/CMakeFiles/string_trim.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
 
 ```
 
 **`stdout`**
 ```
--- Configuring incomplete, errors occurred!
+[  5%] Building CXX object no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o
+[ 10%] Building CXX object no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o
 
 ```
 
@@ -48,24 +56,30 @@ CMake Error at CMakeLists.txt:19:
 </details>
 
 
-<details><summary><b>Homework 4 | Strings processing binaries | Configure CMake</b></summary>
+<details><summary><b>Homework 4 | Strings processing binaries | Build code</b></summary>
 
 
-**`Status code`** 1
+**`Status code`** 2
 
 **`stderr`**
 ```css
-CMake Error at CMakeLists.txt:19:
-  Parse error.  Expected a newline, got identifier with text
-  "add_subdirectory".
-
-
+c++: fatal error: cannot specify ‘-o’ with ‘-c’, ‘-S’ or ‘-E’ with multiple files
+compilation terminated.
+c++: fatal error: cannot specify ‘-o’ with ‘-c’, ‘-S’ or ‘-E’ with multiple files
+compilation terminated.
+gmake[2]: *** [no_strings_attached/CMakeFiles/string_split.dir/build.make:76: no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:949: no_strings_attached/CMakeFiles/string_split.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [no_strings_attached/CMakeFiles/string_trim.dir/build.make:76: no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:975: no_strings_attached/CMakeFiles/string_trim.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
 
 ```
 
 **`stdout`**
 ```
--- Configuring incomplete, errors occurred!
+[  5%] Building CXX object no_strings_attached/CMakeFiles/string_split.dir/string_split.cpp.o
+[ 10%] Building CXX object no_strings_attached/CMakeFiles/string_trim.dir/string_trim.cpp.o
 
 ```
 
