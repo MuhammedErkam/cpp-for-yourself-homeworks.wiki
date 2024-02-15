@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework2
-Commit: dfd8c99b134fa2cd8f443fb97f5e94088ebdf29f
+Commit: b86d22db54db9aa9bf6257228ce94a143733b22d
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -11,53 +11,7 @@ Commit: dfd8c99b134fa2cd8f443fb97f5e94088ebdf29f
 | Homework 1 | Print hello world | Build binary | ✅ |
 |  |  | Output is correct | ✅ |
 | Homework 2 | Fortune teller | Build binary | ✅ |
-|  |  | Fortune telling checks out for you in spring | ❌ |
-
-# Encountered errors
-
-<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for you in spring</b></summary>
-
-
-**`Status code`** 13
-
-**`Input`**
-```
-echo You spring fearless clever | ./fortune_teller
-```
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -4,4 +4,6 @@
-
- (pick from 'spring', 'summer', 'autumn', 'winter')
- Please enter an adjective:
- Please enter another adjective:
-+
-+Here is your description:
- You, the clever STL guru that eats UB for breakfast
-
-```
-
-**`stdout`**
-```
-Welcome to the fortune teller program!
-Please enter your name:
-Please enter the time of year when you were born:
-(pick from 'spring', 'summer', 'autumn', 'winter')
-Please enter an adjective:
-Please enter another adjective:
-You, the clever STL guru that eats UB for breakfast
-
-```
-
-
---------
-
-</details>
-
+|  |  | Fortune telling checks out for you in spring | ✅ |
+|  |  | Fortune telling checks out for me in autumn | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
