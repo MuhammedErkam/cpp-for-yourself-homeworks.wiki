@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework4
-Commit: 7a00944b7dac970022a8ad5386096d92bdcacd6b
+Commit: 6851087294e8ec929205ce835f555f3eb4a0f7d5
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -16,5 +16,63 @@ Commit: 7a00944b7dac970022a8ad5386096d92bdcacd6b
 | Homework 3 | Guessing game | Build binary | ✅ |
 |  |  | Guess 1 out of 1 numbers | ✅ |
 |  |  | Guess after some searching | ✅ |
+| Homework 4 | Strings processing library | Configure CMake | ❌ |
+|  | Strings processing binaries | Configure CMake | ❌ |
+
+# Encountered errors
+
+<details><summary><b>Homework 4 | Strings processing library | Configure CMake</b></summary>
+
+
+**`Status code`** 1
+
+**`stderr`**
+```css
+CMake Error at CMakeLists.txt:19:
+  Parse error.  Expected a newline, got identifier with text
+  "add_subdirectory".
+
+
+
+```
+
+**`stdout`**
+```
+-- Configuring incomplete, errors occurred!
+
+```
+
+
+--------
+
+</details>
+
+
+<details><summary><b>Homework 4 | Strings processing binaries | Configure CMake</b></summary>
+
+
+**`Status code`** 1
+
+**`stderr`**
+```css
+CMake Error at CMakeLists.txt:19:
+  Parse error.  Expected a newline, got identifier with text
+  "add_subdirectory".
+
+
+
+```
+
+**`stdout`**
+```
+-- Configuring incomplete, errors occurred!
+
+```
+
+
+--------
+
+</details>
+
 --------
 With ❤️ from Homework Bot 🤖
