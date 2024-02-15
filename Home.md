@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework4
-Commit: 6daf5f421d14cc242185c9d83a4cddc9101e1260
+Commit: d57f560535be7fc3d7fd7ebc015850d94b664493
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -24,47 +24,6 @@ Commit: 6daf5f421d14cc242185c9d83a4cddc9101e1260
 |  | Strings processing binaries | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
 |  |  | Split string | ✅ |
-|  |  | Trim string | ❌ |
-
-# Encountered errors
-
-<details><summary><b>Homework 4 | Strings processing binaries | Trim string</b></summary>
-
-
-**`Status code`** 13
-
-**`Input`**
-```
-echo "  hello world   " | ./build/examples/trim_strings
-```
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -1,3 +1,3 @@
-
- Example program that trims strings.
- Please enter a string:
--Your trimmed string:'hello world'
-+Your trimmed string: 'hello world'
-
-```
-
-**`stdout`**
-```
-Example program that trims strings.
-Please enter a string:
-Your trimmed string:'hello world'
-
-```
-
-
---------
-
-</details>
-
+|  |  | Trim string | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
