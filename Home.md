@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework4
-Commit: 161f4f528c9b43af06398184a9aed0a7f5ffb1b9
+Commit: b002be64f2fee7637e34ba26ef58de51e0c26a63
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -23,18 +23,19 @@ Commit: 161f4f528c9b43af06398184a9aed0a7f5ffb1b9
 |  |  | Run your and validation tests | ✅ |
 |  | Strings processing binaries | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
-|  |  | Split string | ❌ |
+|  |  | Split string | ✅ |
+|  |  | Trim string | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 4 | Strings processing binaries | Split string</b></summary>
+<details><summary><b>Homework 4 | Strings processing binaries | Trim string</b></summary>
 
 
 **`Status code`** 13
 
 **`Input`**
 ```
-echo "hello world" | ./build/examples/split_strings
+echo "  hello world   " | ./build/examples/trim_strings
 ```
 
 **`Output mismatch`**
@@ -45,18 +46,19 @@ echo "hello world" | ./build/examples/split_strings
 
 @@ -1,3 +1,3 @@
 
- Example program that splits strings.
+ Example program that trims strings.
 -Please enter a string: 
+-Your trim string:''
 +Please enter a string:
- Your split string: 'hello' 'world'
++Your trimmed string: 'hello world'
 
 ```
 
 **`stdout`**
 ```
-Example program that splits strings.
+Example program that trims strings.
 Please enter a string: 
-Your split string: 'hello' 'world'
+Your trim string:''
 
 ```
 
