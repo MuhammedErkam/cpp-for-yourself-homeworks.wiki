@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework3
-Commit: 3692f79e6935db945c19f16198a6f014c37052f5
+Commit: 7de978aecf859ad56029ac8908defc7eac96c661
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -34,16 +34,12 @@ echo 1 1 1 | ./guessing_game
 
 +++ Expected output
 
-@@ -1,7 +1,6 @@
+@@ -3,5 +3,4 @@
 
- Welcome to the GUESSING GAME!
- I will generate a number and you will guess it!
--Please provide the smallest number: 
--Please provide the largest number: 
-+Please provide the smallest number:
-+Please provide the largest number:
+ Please provide the smallest number:
+ Please provide the largest number:
  I've generated a number. Try to guess it!
--Please provide the next guess: 
+-Please provide the next guess:
 -You've done it! You guessed the number 1 in 1 guesses!
 +Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
 
@@ -53,10 +49,10 @@ echo 1 1 1 | ./guessing_game
 ```
 Welcome to the GUESSING GAME!
 I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
+Please provide the smallest number:
+Please provide the largest number:
 I've generated a number. Try to guess it!
-Please provide the next guess: 
+Please provide the next guess:
 You've done it! You guessed the number 1 in 1 guesses!
 
 ```
