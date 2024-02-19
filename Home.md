@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework5
-Commit: a5941cbd11dab6e269fa259d08a30eb2a28717f2
+Commit: 6051d1172985fd023083ad3f9b2d0977c78e0890
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -69,7 +69,7 @@ Note: Google Test filter = StbImage_test.test2
 [----------] Global test environment set-up.
 [----------] 1 test from StbImage_test
 [ RUN      ] StbImage_test.test2
-Failed to load image data from file: "/home/erkam/Desktop/CppTuts/CodeForYourself/homeworks/homework5/pixelator/pixelator/test_data/test.png"
+Failed to load image data from file: "pixelator/test_data/test.png"
 /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/pixelator/stb_image_data_view_test.cpp:30: Failure
 Expected equality of these values:
   empty
@@ -117,14 +117,14 @@ Expected equality of these values:
  1 FAILED TEST
 
       Start 10: StbImage_test.test4
- 9/11 Test #10: StbImage_test.test4 ..............***Exception: SegFault  0.13 sec
+ 9/11 Test #10: StbImage_test.test4 ..............***Exception: SegFault  0.09 sec
 Running main() from /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/external/googletest/googletest/src/gtest_main.cc
 Note: Google Test filter = StbImage_test.test4
 [==========] Running 1 test from 1 test suite.
 [----------] Global test environment set-up.
 [----------] 1 test from StbImage_test
 [ RUN      ] StbImage_test.test4
-Failed to load image data from file: "/home/erkam/Desktop/CppTuts/CodeForYourself/homeworks/homework5/pixelator/pixelator/test_data/test.png"
+Failed to load image data from file: "pixelator/test_data/test.png"
 
       Start 11: PixelateImage.test1
 10/11 Test #11: PixelateImage.test1 ..............***Failed    0.00 sec
@@ -134,7 +134,7 @@ Note: Google Test filter = PixelateImage.test1
 [----------] Global test environment set-up.
 [----------] 1 test from PixelateImage
 [ RUN      ] PixelateImage.test1
-Failed to load image data from file: "/home/erkam/Desktop/CppTuts/CodeForYourself/homeworks/homework5/grumpy_little.png"
+Failed to load image data from file: "pixelator/test_data/grumpy_little.png"
 unknown file: Failure
 C++ exception with description "cannot create std::vector larger than max_size()" thrown in the test body.
 
@@ -149,19 +149,19 @@ C++ exception with description "cannot create std::vector larger than max_size()
 
  1 FAILED TEST
 
-11/11 Test  #9: StbImage_test.test3 ..............***Exception: SegFault  0.15 sec
+11/11 Test  #9: StbImage_test.test3 ..............***Exception: SegFault  0.10 sec
 Running main() from /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/external/googletest/googletest/src/gtest_main.cc
 Note: Google Test filter = StbImage_test.test3
 [==========] Running 1 test from 1 test suite.
 [----------] Global test environment set-up.
 [----------] 1 test from StbImage_test
 [ RUN      ] StbImage_test.test3
-Failed to load image data from file: "/home/erkam/Desktop/CppTuts/CodeForYourself/homeworks/homework5/pixelator/pixelator/test_data/test.png"
+Failed to load image data from file: "pixelator/test_data/test.png"
 
 
 64% tests passed, 4 tests failed out of 11
 
-Total Test time (real) =   0.16 sec
+Total Test time (real) =   0.11 sec
 
 The following tests FAILED:
 	  8 - StbImage_test.test2 (Failed)
