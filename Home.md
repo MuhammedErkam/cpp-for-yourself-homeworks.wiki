@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework5
-Commit: 6051d1172985fd023083ad3f9b2d0977c78e0890
+Commit: 7e7d356bc8f09f4938bd188eba7570074c1524f3
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -69,7 +69,7 @@ Note: Google Test filter = StbImage_test.test2
 [----------] Global test environment set-up.
 [----------] 1 test from StbImage_test
 [ RUN      ] StbImage_test.test2
-Failed to load image data from file: "pixelator/test_data/test.png"
+Failed to load image data from file: "/home/erkam/Desktop/Projects/CppCourse/cpp-for-yourself-homeworks/homeworks/homework_5/pixelator/pixelator/test_data/test.png"
 /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/pixelator/stb_image_data_view_test.cpp:30: Failure
 Expected equality of these values:
   empty
@@ -124,7 +124,7 @@ Note: Google Test filter = StbImage_test.test4
 [----------] Global test environment set-up.
 [----------] 1 test from StbImage_test
 [ RUN      ] StbImage_test.test4
-Failed to load image data from file: "pixelator/test_data/test.png"
+Failed to load image data from file: "/home/erkam/Desktop/Projects/CppCourse/cpp-for-yourself-homeworks/homeworks/homework_5/pixelator/pixelator/test_data/test.png"
 
       Start 11: PixelateImage.test1
 10/11 Test #11: PixelateImage.test1 ..............***Failed    0.00 sec
@@ -134,7 +134,7 @@ Note: Google Test filter = PixelateImage.test1
 [----------] Global test environment set-up.
 [----------] 1 test from PixelateImage
 [ RUN      ] PixelateImage.test1
-Failed to load image data from file: "pixelator/test_data/grumpy_little.png"
+Failed to load image data from file: "/home/erkam/Desktop/Projects/CppCourse/cpp-for-yourself-homeworks/homeworks/homework_5/pixelator/pixelator/test_data/grumpy_little.png"
 unknown file: Failure
 C++ exception with description "cannot create std::vector larger than max_size()" thrown in the test body.
 
@@ -156,7 +156,7 @@ Note: Google Test filter = StbImage_test.test3
 [----------] Global test environment set-up.
 [----------] 1 test from StbImage_test
 [ RUN      ] StbImage_test.test3
-Failed to load image data from file: "pixelator/test_data/test.png"
+Failed to load image data from file: "/home/erkam/Desktop/Projects/CppCourse/cpp-for-yourself-homeworks/homeworks/homework_5/pixelator/pixelator/test_data/test.png"
 
 
 64% tests passed, 4 tests failed out of 11
