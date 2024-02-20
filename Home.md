@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework5
-Commit: a4f2cf5e2ceb81010e6e93f5b8ab656e5e4eabfd
+Commit: 4b4c42d944e5127c20bbe58225a41104e33451a6
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -40,9 +40,9 @@ Commit: a4f2cf5e2ceb81010e6e93f5b8ab656e5e4eabfd
 **`stderr`**
 ```css
 In file included from /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/validation_tests/drawer_test.cpp:1:
-/tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/pixelator/drawer.hpp:3:10: fatal error: ftxui/screen/screen.hpp: No such file or directory
-    3 | #include "ftxui/screen/screen.hpp"
-      |          ^~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/pixelator/drawer.hpp:3:10: fatal error: ../external/ftxui/include/ftxui/screen/screen.hpp: No such file or directory
+    3 | #include <../external/ftxui/include/ftxui/screen/screen.hpp>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 compilation terminated.
 gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:76: validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o] Error 1
 gmake[1]: *** [CMakeFiles/Makefile2:1401: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
