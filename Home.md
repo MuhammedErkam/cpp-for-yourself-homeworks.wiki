@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework5
-Commit: 534f1858f5399405ead6a269211b7e6526502075
+Commit: c528884124371bb6bf662894dd8d5d0165d53e1e
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -39,19 +39,12 @@ Commit: 534f1858f5399405ead6a269211b7e6526502075
 
 **`stderr`**
 ```css
-In file included from /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/pixelator/drawer.hpp:3,
-                 from /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/validation_tests/drawer_test.cpp:1:
-/tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/external/ftxui/include/ftxui/screen/screen.hpp:12:10: fatal error: ftxui/screen/box.hpp: No such file or directory
-   12 | #include "ftxui/screen/box.hpp"       // for Box
-      |          ^~~~~~~~~~~~~~~~~~~~~~
+In file included from /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/validation_tests/drawer_test.cpp:1:
+/tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/pixelator/drawer.hpp:3:10: fatal error: ftxui/screen/screen.hpp: No such file or directory
+    3 | #include <ftxui/screen/screen.hpp>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~
 compilation terminated.
 gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:76: validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o] Error 1
-gmake[2]: *** Waiting for unfinished jobs....
-/tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/validation_tests/image_test.cpp:3:10: fatal error: ftxui/screen/color.hpp: No such file or directory
-    3 | #include "ftxui/screen/color.hpp"
-      |          ^~~~~~~~~~~~~~~~~~~~~~~~
-compilation terminated.
-gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:90: validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o] Error 1
 gmake[1]: *** [CMakeFiles/Makefile2:1401: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
 gmake[1]: *** Waiting for unfinished jobs....
 gmake: *** [Makefile:166: all] Error 2
@@ -84,9 +77,6 @@ gmake: *** [Makefile:166: all] Error 2
 [ 19%] Built target pixelate
 [ 20%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
 [ 61%] Built target dom
-[ 62%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/image_test.cpp.o
-[ 64%] Built target gmock_main
-[ 89%] Built target component
 
 ```
 
