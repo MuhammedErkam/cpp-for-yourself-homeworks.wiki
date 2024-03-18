@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework5
-Commit: 8ae902400f6d9630e93cb981d64e6b01bfd479d9
+Commit: e14380d4f6f48ca356443038f8362d54f04724f2
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -27,56 +27,65 @@ Commit: 8ae902400f6d9630e93cb981d64e6b01bfd479d9
 |  |  | Trim string | ✅ |
 | Homework 5 | Pixelator build | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
-|  |  | Run your tests | ✅ |
-|  |  | Inject and build validation tests | ❌ |
+|  |  | Run your tests | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 5 | Pixelator build | Inject and build validation tests</b></summary>
+<details><summary><b>Homework 5 | Pixelator build | Run your tests</b></summary>
 
 
-**`Status code`** 2
+**`Status code`** 8
 
 **`stderr`**
 ```css
-In file included from /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/validation_tests/drawer_test.cpp:1:
-/tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/pixelator/drawer.hpp:3:10: fatal error: ftxui/screen/screen.hpp: No such file or directory
-    3 | #include "ftxui/screen/screen.hpp"
-      |          ^~~~~~~~~~~~~~~~~~~~~~~~~
-compilation terminated.
-gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:76: validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:1401: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
-gmake[1]: *** Waiting for unfinished jobs....
-gmake: *** [Makefile:166: all] Error 2
+Errors while running CTest
 
 ```
 
 **`stdout`**
 ```
--- CMAKE_BUILD_TYPE: Release
--- ┌─ FTXUI options ─────────────────────
--- │ FTXUI_ENABLE_INSTALL     : ON
--- │ FTXUI_BUILD_EXAMPLES     : OFF
--- │ FTXUI_QUIET              : OFF
--- │ FTXUI_BUILD_DOCS         : OFF
--- │ FTXUI_BUILD_TESTS        : OFF
--- │ FTXUI_BUILD_TESTS_FUZZER : OFF
--- │ FTXUI_ENABLE_COVERAGE    : OFF
--- │ FTXUI_DEV_WARNINGS       : OFF
--- │ FTXUI_CLANG_TIDY         : OFF
--- └─────────────────────────────────────
--- Configuring done (0.0s)
--- Generating done (0.0s)
--- Build files have been written to: /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/build
-[  2%] Built target gtest
-[  9%] Built target screen
-[ 11%] Built target use_stb_image
-[ 13%] Built target gmock
-[ 15%] Built target gtest_main
-[ 17%] Built target use_ftxui
-[ 19%] Built target pixelate
-[ 20%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
-[ 61%] Built target dom
+Internal ctest changing into directory: /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/build
+Test project /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/build
+      Start  1: Image_test.test1
+      Start  2: Image_test.test2
+ 1/12 Test  #1: Image_test.test1 .................   Passed    0.00 sec
+      Start  3: Image_test.test3
+ 2/12 Test  #2: Image_test.test2 .................   Passed    0.00 sec
+      Start  4: Image_test.test4
+ 3/12 Test  #3: Image_test.test3 .................   Passed    0.00 sec
+      Start  5: Image_test.test5
+ 4/12 Test  #4: Image_test.test4 .................   Passed    0.00 sec
+      Start  6: Image_test.test6
+ 5/12 Test  #5: Image_test.test5 .................   Passed    0.00 sec
+      Start  7: StbImage_test.test1
+ 6/12 Test  #6: Image_test.test6 .................   Passed    0.00 sec
+      Start  8: StbImage_test.test2
+ 7/12 Test  #7: StbImage_test.test1 ..............   Passed    0.00 sec
+      Start  9: StbImage_test.test3
+ 8/12 Test  #8: StbImage_test.test2 ..............   Passed    0.00 sec
+      Start 10: StbImage_test.test4
+ 9/12 Test  #9: StbImage_test.test3 ..............   Passed    0.00 sec
+      Start 11: PixelateImage.test1
+10/12 Test #10: StbImage_test.test4 ..............   Passed    0.00 sec
+      Start 12: Drawer_Test.test1
+11/12 Test #12: Drawer_Test.test1 ................***Failed    0.00 sec
+Running main() from /tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/external/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Drawer_Test.test1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Drawer_Test
+[ RUN      ] Drawer_Test.test1
+Failed to load image data from file: "../pixelator/test_data/test.png"
+Image could not be loaded
+
+12/12 Test #11: PixelateImage.test1 ..............   Passed    0.01 sec
+
+92% tests passed, 1 tests failed out of 12
+
+Total Test time (real) =   0.02 sec
+
+The following tests FAILED:
+	 12 - Drawer_Test.test1 (Failed)
 
 ```
 
