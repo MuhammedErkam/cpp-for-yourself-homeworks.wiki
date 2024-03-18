@@ -1,7 +1,7 @@
 ```
 Author: MuhammedErkam
 Branch: homework5
-Commit: e14380d4f6f48ca356443038f8362d54f04724f2
+Commit: 0e2c3dfffb1c824bb098e1776b1700b793b3a3c5
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -75,8 +75,32 @@ Note: Google Test filter = Drawer_Test.test1
 [----------] Global test environment set-up.
 [----------] 1 test from Drawer_Test
 [ RUN      ] Drawer_Test.test1
-Failed to load image data from file: "../pixelator/test_data/test.png"
-Image could not be loaded
+/tmp/homework_checker/pixelator_1cd5488e16ae206dbbbecfde829292b3/pixelator/drawer_test.cpp:25: Failure
+Expected equality of these values:
+  str
+    Which is: "\x1B[39m\x1B[48;2;0;0;0m   \x1B[39m\x1B[49m   \r\n\x1B[39m\x1B[48;2;0;0;0m   \x1B[39m\x1B[49m   \r\n\x1B[39m\x1B[48;2;255;255;255m   \x1B[39m\x1B[49m   "
+  drawer.ToString()
+    Which is: "\x1B[39m\x1B[40m   \x1B[39m\x1B[49m   \r\n\x1B[39m\x1B[40m   \x1B[39m\x1B[49m   \r\n\x1B[39m\x1B[107m   \x1B[39m\x1B[49m   "
+With diff:
+@@ -1,3 +1,3 @@
+-\x1B[39m\x1B[48;2;0;0;0m   \x1B[39m\x1B[49m   \r
+-\x1B[39m\x1B[48;2;0;0;0m   \x1B[39m\x1B[49m   \r
+-\x1B[39m\x1B[48;2;255;255;255m   \x1B[39m\x1B[49m   
++\x1B[39m\x1B[40m   \x1B[39m\x1B[49m   \r
++\x1B[39m\x1B[40m   \x1B[39m\x1B[49m   \r
++\x1B[39m\x1B[107m   \x1B[39m\x1B[49m   
+
+
+[  FAILED  ] Drawer_Test.test1 (0 ms)
+[----------] 1 test from Drawer_Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Drawer_Test.test1
+
+ 1 FAILED TEST
 
 12/12 Test #11: PixelateImage.test1 ..............   Passed    0.01 sec
 
